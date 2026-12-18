@@ -1,3 +1,4 @@
 name: PlayerNotificationPlugin
-version: 1.0
+version: 1.0-lakuna.1
+api-version: '1.21'
 main: io.github.zdwolfe.mc.playernotification.Main

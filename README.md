@@ -58,3 +58,11 @@ Visit the [official Discord documentation](https://support.discord.com/hc/en-us/
 
 As of this writing, you use Edit Channel > Integrations > Webhooks
 ![](./docs/discord-webhook.png )
+
+
+## Paper 1.21.1 port (Lakuna-2901 fork, 1.0-lakuna.1)
+
+Ported to Paper 1.21.1 / Java 21 (api-version '1.21'). No Java code changes
+were needed. The webhook URL is user-configured in config.yml (default
+http://localhost:8080); set it to your Discord webhook to receive join/leave
+notifications. License (MIT) unchanged, bundled in the jar.
